@@ -1,0 +1,37 @@
+# Backend - Maven
+backend/target/
+backend/*.jar
+backend/*.war
+backend/.mvn/
+!backend/.mvn/wrapper/maven-wrapper.jar
+backend/mvnw
+backend/mvnw.cmd
+
+# Backend - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Backend - Logs
+*.log
+logs/
+
+# Frontend - Node
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files (IMPORTANT - Never commit DB credentials!)
+*.env
+application-local.properties
